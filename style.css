@@ -1,0 +1,53 @@
+body{
+    background-color: green;
+}
+.deck-box {
+  width: 120px;
+  height: 170px;
+  border-radius: 10px;
+  border: 3px solid #333;
+  background: linear-gradient(135deg, #666, #ccc);
+  background-image: url("card-image.jpg");
+  background-size: cover;  
+  background-position: center;  
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.deck-empty {
+  width: 120px;
+  height: 170px;
+  border-radius: 10px;
+  border: 3px dashed gray;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  color: gray;
+  font-weight: bold;
+}
+.card-box {
+  width: 90px;
+  height: 130px;
+  border-radius: 10px;
+  background: white;
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s;
+}
+
+.card-box:hover {
+  transform: scale(1.05);
+}
